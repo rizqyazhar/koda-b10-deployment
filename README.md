@@ -190,3 +190,11 @@ $ chmod 644 README.md
 ```
 
 ![task 10](/img/task10.png)
+
+### 11. Transfer all ownership to dako and group remains devteam
+
+```sh
+$ sudo chown -R dako projectX
+```
+
+![task 11](/img/task11.png)
