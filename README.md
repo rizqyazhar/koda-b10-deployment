@@ -180,3 +180,13 @@ $ chmod o=r,u=rw,g=rw app.sh
 ```
 
 ![task 9](/img/task9.png)
+
+### 10. Make README read only using absolute permission
+
+be readable by everyone, writable only by the owner, not executable by anyone
+
+```sh
+$ chmod 644 README.md
+```
+
+![task 10](/img/task10.png)
