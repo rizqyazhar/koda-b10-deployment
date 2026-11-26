@@ -129,3 +129,15 @@ $ chmod u=x,g=x,o-r app.sh
 ```
 
 ![task5](/img/task5.png)
+
+### 6. Protecting sensitive data
+
+Set permissions to data/input.txt so that:
+
+Only the owner can read and write, so no one else has any access
+
+```sh
+$ chmod 600 input.txt
+```
+
+![task6](/img/task6.png)
