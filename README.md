@@ -76,3 +76,41 @@ $ chmod 750 projectX
 ```
 
 ![restrict access](/img/task3.png)
+
+### 4. Create following structure
+
+- Enter a projectX directory
+
+```sh
+$ cd projectX
+```
+
+- Create file README.md
+
+```sh
+$ touch README.md
+```
+
+- Create folder and file: src and app.sh in (/src/app.sh)
+
+```sh
+$ mkdir src
+
+$ cd src
+
+$ touch app.sh
+```
+
+![task4-1](/img/task4-1.png)
+
+- Create folder and file: data and input.txt in (/data/input.txt)
+
+```sh
+$ mkdir data
+
+$ cd data
+
+$ touch input.txt
+```
+
+![task4-2](/img/task4-2.png)
