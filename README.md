@@ -60,3 +60,19 @@ $ sudo chown koda:devteam projectX
 ```
 
 ![chown](/img/chown-user-group.png)
+
+### 3. Restricting access
+
+a. Ensure that:
+
+- Owner: full access
+- Group: read and execute
+- Others: no access
+
+b. Use numeric/absolute mode
+
+```sh
+$ chmod 750 projectX
+```
+
+![restrict access](/img/task3.png)
