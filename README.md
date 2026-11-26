@@ -45,10 +45,18 @@ $ sudo usermod -aG devteam dako
 
 ![move to devteam](/img/movetodevteam.png)
 
-- Create project directory projectX
+- Create project directory projectX in /srv/projectX
 
 ```sh
 & sudo mkdir projectX
 ```
 
 ![mkdir projectX](/img/mkdir-projectX-1.png)
+
+### 2. Make koda the owner and devteam the group owner of /srv/projectX
+
+```sh
+$ sudo chown koda:devteam projectX
+```
+
+![chown](/img/chown-user-group.png)
