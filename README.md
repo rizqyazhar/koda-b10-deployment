@@ -168,3 +168,15 @@ chown -R koda:devteam projectX
 ```
 
 ![task 8](/img/task8.png)
+
+### 9. Prevent accidental deletion to files inside projectX, it can't be deleted by users outside devteam but members of devteam can still create and delete files
+
+```sh
+$ chmod o=r,u=rw,g=rw README.md
+
+$ chmod o=r,u=rw,g=rw input.txt
+
+$ chmod o=r,u=rw,g=rw app.sh
+```
+
+![task 9](/img/task9.png)
