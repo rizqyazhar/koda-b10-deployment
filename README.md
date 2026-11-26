@@ -114,3 +114,18 @@ $ touch input.txt
 ```
 
 ![task4-2](/img/task4-2.png)
+
+### 5. Fixing permissions
+
+a. The script app.sh must:
+
+- Be executable by owner and group
+- Not executable by others
+
+b. Use symbolic mode to modify permissions
+
+```sh
+$ chmod u=x,g=x,o-r app.sh
+```
+
+![task5](/img/task5.png)
