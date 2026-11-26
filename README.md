@@ -141,3 +141,30 @@ $ chmod 600 input.txt
 ```
 
 ![task6](/img/task6.png)
+
+### 7. Allow group collaboration
+
+a. All member devteam should:
+
+- Be able to read and write files in src
+- Be able to access the directory
+
+b. Apply permissions recursively to the src directory
+
+change owner group of /src/ to devteam
+
+```sh
+$ chown -R :devteam src
+```
+
+![task7](/img/task7-1.png)
+
+### 8. Change ownership to project
+
+The project now is maintained by a team, the ownership of all files and directories under srv/projectX so that the owner is koda and the group is devteam. Use a single a command
+
+```sh
+chown -R koda:devteam projectX
+```
+
+![task 8](/img/task8.png)
