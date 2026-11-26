@@ -1,0 +1,54 @@
+# Minitask Deployment
+
+## Scenario
+
+- Users:
+  1. koda
+  2. dako
+
+- Group:
+  devteam (both users are here)
+
+- The project directory is /srv/projectX
+
+## Task
+
+### 1. Initial setup (create users, group and directory based on scenario)
+
+- Create group: devteam
+
+```sh
+$ sudo addgroup devteam
+```
+
+![add group devteam](/img/addgroup.png)
+
+- Create user: koda, dako
+
+```sh
+$ sudo adduser koda
+
+$ sudo adduser dako
+```
+
+![add user 1](/img/adduser1.png)
+
+![add user 2](/img/adduser2.png)
+
+- Move both users to group devteam
+
+```sh
+$ sudo usermod -aG devteam koda
+
+$ sudo usermod -aG devteam dako
+```
+
+![move to devteam](/img/movetodevteam.png)
+
+- Create project directory projectX
+
+```sh
+& sudo mkdir projectX
+```
+
+![mkdir projectX](/img/mkdir-projectX-1.png)
